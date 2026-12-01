@@ -1,4 +1,4 @@
-<img src="logo.svg" alt="" width="96" align="right">
+![Hundo: where you are in your games, read straight from your saves](screenshots/hero.jpg)
 
 # Hundo
 
@@ -8,14 +8,19 @@ Hundo is a desktop app for Linux, macOS and Windows. It finds your games and
 their saves, reads each one with a module written for that game, and shows
 your progress and what is left for 100 %.
 
-![Your library, and the game you were playing](screenshots/home.png)
+## Screenshots
 
-| | |
+| Your library | A game's page |
 |---|---|
-| ![A game's page: where you are, what is next](screenshots/game.png) | ![The game's own map, each thing at its spot](screenshots/map.png) |
-| **Where you are, and what is next**, read from the save itself. | **The game's map**, with each thing at its spot, done or not. |
-| ![Steam achievements, with how to get each](screenshots/achievements.png) | |
-| **Steam achievements**, how rare each is, and how to get the ones that need more than their description. | |
+| ![The home page: the game you were playing and your library](screenshots/home.png) | ![A game's page: where you are and what is next](screenshots/game.png) |
+
+| The game's map | Steam achievements |
+|---|---|
+| ![The top of Hallownest, each thing at its spot](screenshots/map.png) | ![Steam achievements, how rare each is, and how to get it](screenshots/achievements.png) |
+
+| Dark or light, as you like |
+|---|
+| ![The same page in the dark and the light theme](screenshots/themes.png) |
 
 ## Download
 
@@ -23,9 +28,9 @@ Get the [latest release](https://github.com/hundo-app/releases/releases/latest):
 
 | System | File |
 |---|---|
-| Linux | `.AppImage` (updates itself), `.deb`, `.rpm` |
-| macOS | `.dmg`, Apple Silicon (`aarch64`) or Intel (`x64`) |
-| Windows | `.msi` |
+| Linux | `.AppImage` (updates itself), `.deb`, `.rpm`, `.flatpak` |
+| macOS | `.dmg`, one for Apple Silicon and Intel |
+| Windows | `setup.exe` or `.msi` |
 
 The app checks for updates and installs them for you (Windows, macOS,
 AppImage). Game modules update on their own, without a new version of the app.
@@ -42,9 +47,21 @@ The installers are not signed yet, so the system warns about them once:
 
 ## Supported games
 
-Hollow Knight · Hollow Knight: Silksong · Hades · Nine Sols · Schedule I ·
-Clair Obscur: Expedition 33. Each is a module in [hundo-app/modules](https://github.com/hundo-app/modules),
-where anyone can add one.
+Each game is a module in [hundo-app/modules](https://github.com/hundo-app/modules),
+where anyone can add one. Modules update on their own, without a new version
+of the app.
+
+| Game | What Hundo reads | Map | Achievement guides | Status |
+|---|---|:---:|:---:|---|
+| Hollow Knight | Official 112 %, charms, equipment, spells, bosses, warrior dreams, Grimm, pantheons, Hunter's Journal | ✓ | 48 | ✅ Checked on real saves (game 1.5.12620) |
+| Hollow Knight: Silksong | 100 % completion (crests, tools, skills, fragments, upgrades), fleas, mementos, keys, Hunter's Journal | ✓ | 31 | ✅ Exact to the percent on two real saves (game 1.0.30000) |
+| Hades | Infernal arms and Aspects, keepsakes, realms reached, Fated List, relationships, resources | ✓ | 43 | ✅ Checked on a real save (game 38290) |
+| Nine Sols | Seals, key items, root nodes, map chips, jades, skills, arrows, tools, collectibles, poisons, the database | ✓ | 22 | ✅ Checked on a real save |
+| Schedule I | Rank, quests and steps, regions, products, properties, businesses, customers | | 9 | ✅ Checked on a real save (game 0.4.7f12) |
+| Clair Obscur: Expedition 33 | Weapons, pictos, outfits and haircuts per character, expedition journals, area by area | | 32 | 🟡 Not yet checked on a real save: [share yours](https://github.com/hundo-app/releases/issues/new?template=save.yml) |
+
+Achievement guides say how to get the Steam achievements whose description
+is not enough, in English and French.
 
 ## Help Hundo
 
