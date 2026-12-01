@@ -1,3 +1,5 @@
+<img src="logo.svg" alt="" width="96" align="right">
+
 # Hundo
 
 **Where you are in your games, read straight from your saves.**
@@ -5,6 +7,15 @@
 Hundo is a desktop app for Linux, macOS and Windows. It finds your games and
 their saves, reads each one with a module written for that game, and shows
 your progress and what is left for 100 %.
+
+![Your library, and the game you were playing](screenshots/home.png)
+
+| | |
+|---|---|
+| ![A game's page: where you are, what is next](screenshots/game.png) | ![The game's own map, each thing at its spot](screenshots/map.png) |
+| **Where you are, and what is next**, read from the save itself. | **The game's map**, with each thing at its spot, done or not. |
+| ![Steam achievements, with how to get each](screenshots/achievements.png) | |
+| **Steam achievements**, how rare each is, and how to get the ones that need more than their description. | |
 
 ## Download
 
@@ -19,10 +30,20 @@ Get the [latest release](https://github.com/hundo-app/releases/releases/latest):
 The app checks for updates and installs them for you (Windows, macOS,
 AppImage). Game modules update on their own, without a new version of the app.
 
+### First launch
+
+The installers are not signed yet, so the system warns about them once:
+
+- **Windows**: SmartScreen says it protected your PC. Click **More info**, then
+  **Run anyway**.
+- **macOS**: if it says Hundo "is damaged" or "cannot be opened", move it to
+  Applications, then run `xattr -dr com.apple.quarantine /Applications/Hundo.app`
+  in Terminal, or right-click the app and choose **Open**.
+
 ## Supported games
 
-Hollow Knight · Hollow Knight: Silksong · Hades · Schedule I · Clair Obscur:
-Expedition 33. Each is a module in [hundo-app/modules](https://github.com/hundo-app/modules),
+Hollow Knight · Hollow Knight: Silksong · Hades · Nine Sols · Schedule I ·
+Clair Obscur: Expedition 33. Each is a module in [hundo-app/modules](https://github.com/hundo-app/modules),
 where anyone can add one.
 
 ## Help Hundo

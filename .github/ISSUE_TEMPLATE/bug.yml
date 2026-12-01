@@ -19,7 +19,7 @@ body:
     attributes:
       label: Hundo version
       description: Settings → About.
-      placeholder: 0.1.0-alpha
+      placeholder: 0.1.0
   - type: dropdown
     id: system
     attributes:
