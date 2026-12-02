@@ -53,12 +53,12 @@ of the app.
 
 | Game | What Hundo reads | Map | Achievement guides | Status |
 |---|---|:---:|:---:|---|
-| Hollow Knight | Official 112 %, charms, equipment, spells, bosses, warrior dreams, Grimm, pantheons, Hunter's Journal | ✓ | 48 | ✅ Checked on real saves (game 1.5.12620) |
-| Hollow Knight: Silksong | 100 % completion (crests, tools, skills, fragments, upgrades), fleas, mementos, keys, Hunter's Journal | ✓ | 31 | ✅ Exact to the percent on two real saves (game 1.0.30000) |
-| Hades | Infernal arms and Aspects, keepsakes, realms reached, Fated List, relationships, resources | ✓ | 43 | ✅ Checked on a real save (game 38290) |
-| Nine Sols | Seals, key items, root nodes, map chips, jades, skills, arrows, tools, collectibles, poisons, the database | ✓ | 22 | ✅ Checked on a real save |
-| Schedule I | Rank, quests and steps, regions, products, properties, businesses, customers | | 9 | ✅ Checked on a real save (game 0.4.7f12) |
-| Clair Obscur: Expedition 33 | Weapons, pictos, outfits and haircuts per character, expedition journals, area by area | | 32 | 🟡 Not yet checked on a real save: [share yours](https://github.com/hundo-app/releases/issues/new?template=save.yml) |
+| Hollow Knight | Official 112 %, charms, equipment, spells, bosses, warrior dreams, Grimm, pantheons, Hunter's Journal | ✓ | 48 | Checked on real saves (game 1.5.12620) |
+| Hollow Knight: Silksong | 100 % completion (crests, tools, skills, fragments, upgrades), fleas, mementos, keys, Hunter's Journal | ✓ | 31 | Exact to the percent on two real saves (game 1.0.30000) |
+| Hades | Infernal arms and Aspects, keepsakes, realms reached, Fated List, relationships, resources | ✓ | 43 | Checked on a real save (game 38290) |
+| Nine Sols | Seals, key items, root nodes, map chips, jades, skills, arrows, tools, collectibles, poisons, the database | ✓ | 22 | Checked on a real save |
+| Schedule I | Rank, quests and steps, regions, products, properties, businesses, customers | | 9 | Checked on a real save (game 0.4.7f12) |
+| Clair Obscur: Expedition 33 | Weapons, pictos, outfits and haircuts per character, expedition journals, area by area | | 32 | Not yet checked on a real save: [share yours](https://github.com/hundo-app/releases/issues/new?template=save.yml) |
 
 Achievement guides say how to get the Steam achievements whose description
 is not enough, in English and French.
@@ -67,11 +67,11 @@ is not enough, in English and French.
 
 | | |
 |---|---|
-| 🐞 [Report a bug](https://github.com/hundo-app/releases/issues/new?template=bug.yml) | Something does not work as it should |
-| 💡 [Suggest an idea](https://github.com/hundo-app/releases/issues/new?template=idea.yml) | A feature, an improvement |
-| 🎮 [Ask for a game](https://github.com/hundo-app/releases/issues/new?template=game.yml) | A game Hundo should learn to read |
-| 💾 [Share a save](https://github.com/hundo-app/releases/issues/new?template=save.yml) | The best way to get a game added |
-| 🗺️ [Roadmap](https://github.com/hundo-app/releases/issues?q=label%3Aroadmap) | What is planned, and what is done |
+| [Report a bug](https://github.com/hundo-app/releases/issues/new?template=bug.yml) | Something does not work as it should |
+| [Suggest an idea](https://github.com/hundo-app/releases/issues/new?template=idea.yml) | A feature, an improvement |
+| [Ask for a game](https://github.com/hundo-app/releases/issues/new?template=game.yml) | A game Hundo should learn to read |
+| [Share a save](https://github.com/hundo-app/releases/issues/new?template=save.yml) | The best way to get a game added |
+| [Roadmap](https://github.com/hundo-app/releases/issues?q=label%3Aroadmap) | What is planned, and what is done |
 
 All of these are also in the app, under **Improve Hundo**: it fills in your
 version, your system and the game for you. Questions go to
